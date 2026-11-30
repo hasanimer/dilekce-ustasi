@@ -1,0 +1,13 @@
+{
+  "name": "dilekce-ustasi-market",
+  "owner": { "name": "hasanimer" },
+  "plugins": [
+    {
+      "name": "dilekce-ustasi",
+      "source": ".",
+      "version": "1.0.0",
+      "description": "Türk hukukunda dilekçe yazımı ve denetimi için doğrulanmış kurallar içeren Claude skill'i.",
+      "author": { "name": "hasanimer" }
+    }
+  ]
+}

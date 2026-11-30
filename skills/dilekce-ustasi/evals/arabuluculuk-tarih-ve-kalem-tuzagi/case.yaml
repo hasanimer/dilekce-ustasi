@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: arabuluculuk-tarih-ve-kalem-tuzagi
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Taslağın arabuluculuk son tutanağı düzenlenmeden açılacağı (dava şartı yokluğu), yıllık izin kaleminin arabuluculukta görüşülmediği ve yemine dayanılacaksa delillerde açıkça yazılması gerektiği tespit edilir.

@@ -1,0 +1,9 @@
+{
+  "name": "dilekce-ustasi",
+  "displayName": "Dilekçe Ustası",
+  "version": "1.0.0",
+  "description": "Türk hukukunda her tür dilekçeyi doğrulanmış kurallarla yazan ve denetleyen Claude skill'i: zorunlu unsurlar, süreler ve dava şartları, 2026 değişiklikleri (7589, 7499), içtihat dersleri, talep sonucu ve delil yazımı, üslup (TCK 128), TDK'ya göre imla ve noktalama, biçim ve UYAP.",
+  "author": { "name": "hasanimer" },
+  "homepage": "https://github.com/hasanimer/dilekce-ustasi",
+  "keywords": ["hukuk", "dilekce", "turk-hukuku", "claude-skills", "uyap", "lawtech"]
+}

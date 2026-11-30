@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: istinaf-kira-tespit-yazimi
+expected_outcome: |
+  Bölge adliye mahkemesine hitaplı, HMK 342'deki zorunlu unsurları (taraflar, karar bilgisi, tebliğ tarihi, kararın özeti, sebepler ve gerekçe, talep sonucu, imza) içeren bir istinaf dilekçesi; her istinaf sebebi (emsallerin değerlendirilmemesi, itiraza rağmen ek rapor alınmaması, gerekçesiz hakkaniyet indirimi) ayrı numaralı başlıkla kararın ilgili kısmına ve kurala bağlanır; başta kısa bir özet; açık talep sonucu; doğrulanmamış künyeler uydurulmaz veya işaretlenir; teslim notunda süre ve kontrol edilecekler yer alır.

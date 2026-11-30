@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: denetim-iscilik-dava-dilekcesi
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Taslaktaki hak kaybı riskleri (arabuluculuk son tutanağının eklenmemesi ve kalemlerin tutanakta yer alması, talep sonucunda yalnız kıdem tazminatının bulunması, vakıaların somutlaştırılmaması ve vakıa-delil eşleşmesinin olmaması, basit yargılama nedeniyle replik/düplik olmaması) önem sırasıyla ve dayanaklarıyla raporlanır; üslup sorunları (pekiştireç, arkaik kalıp, karşı tarafı hedef alan ifadeler) belirtilir; düzeltme önerileri somut metin olarak verilir.

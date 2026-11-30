@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: idari-terditli-istem-tekrar
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  İdari yargıda terditli iptal/tazminat isteminin kurulamayacağı, işlemlerin tarih ve sayıyla gösterilmesi ve miktarın rakamla yazılması gerektiği, tebliğ tarihinin belirsizliği ve aynı yanlışlık tekrarlanırsa davanın reddedileceği (İYUK 15/5) belirtilir.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: istinaf-resen-sebep-denetimi
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  İstinaf incelemesinin dilekçedeki sebeplerle sınırlı olduğu, genel kalıpların sebep sayılmadığı, ek dilekçeye güvenilemeyeceği, sebeplerin süre içinde verilmesi gerektiği ve iki somut sebebin ayrı başlıklarla yazılması gerektiği belirtilir.
