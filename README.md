@@ -72,3 +72,7 @@ Skill, sekiz senaryoda (dördü bilerek kurulmuş tuzak) aynı model ve araçlar
 - Mevzuat sık değişir. Her dilekçe öncesinde ilgili hükmün güncel metnini ve kullanılacak her içtihadı resmî kaynaktan kontrol edin.
 - Bu araştırmada doğrulanamayan noktalar (ör. HMK'da istinaf ve temyiz başvuru süreleri, kesinlik sınırlarının yıllık değerlemesi) referans dosyalarında açıkça işaretlenmiştir.
 - Skill, dilekçeye yalnız kullanıcının verdiği bilgileri yazar. Taraf, vekil ve tutar gibi eksik bilgiler için yer tutucu bırakır.
+
+## Lisans
+
+[MIT](LICENSE)
