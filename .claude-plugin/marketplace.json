@@ -1,6 +1,7 @@
 {
   "name": "dilekce-ustasi-market",
   "owner": { "name": "hasanimer" },
+  "description": "Türk hukukunda dilekçe yazımı ve denetimi için Claude skill'leri.",
   "plugins": [
     {
       "name": "dilekce-ustasi",
