@@ -5,17 +5,17 @@
 ## 14. Kaynakça
 
 ### 14.1. Mevzuat
-- 6100 sayılı Hukuk Muhakemeleri Kanunu, m.26, 29, 31, 32, 33, 77, 107 (mülga), 109, 111, 119-121, 124, 127-130, 136, 139-141, 145, 147, 149, 166, 168, 176-177, 183, 194, 223, 240, 243, 281-282, 297, 316-319, 332, 341-344, 352, 355, 362, 364, 366, 369, 371, 445 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5
+- 6100 sayılı Hukuk Muhakemeleri Kanunu, m.26, 28, 29, 31, 32, 33, 77, 107 (mülga), 109, 111, 119-121, 124, 127-130, 136, 139-141, 145, 147, 149, 166, 168, 176-177, 183, 194, 223, 240, 243, 281-282, 297, 316-319, 332, 341-345, 347, 348, 352, 355, 361, 362, 364, 366, 369, 371, 445, Ek m.1 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5
 - 7251 sayılı Kanun (kabul 22.07.2020, RG 28.07.2020), m.13-15 (HMK 139, 140, 141)
 - 7445 sayılı Kanun m.37 (HUAK 18/B), m.41 (7036 m.3/1), m.43 (yürürlük)
 - 7331 sayılı Kanun (08.07.2021), m.1 (İYUK 11)
 - 7589 sayılı Yargının Etkin ve Verimli İşlemesine Yönelik Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun (RG 31.07.2026, S.33326) — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7589&MevzuatTur=1&MevzuatTertip=5 ; https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-1.htm
 - 7524 sayılı Kanun m.52-53 ve Geçici m.1 (RG 02.08.2024, S.32620) — https://www.resmigazete.gov.tr/eskiler/2024/08/20240802-2.htm
 - 7499 sayılı Kanun (kabul 02.03.2024, RG 12.03.2024, S.32487), m.18-22, 37, 40 — https://www.resmigazete.gov.tr/eskiler/2024/03/20240312.htm
-- 5271 sayılı Ceza Muhakemesi Kanunu, m.101, 173, 216, 237, 268, 271, 273, 288, 289, 291, 294, 295 (mülga), 296, 298, geçici m.6 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5
+- 5271 sayılı Ceza Muhakemesi Kanunu, m.101, 173, 216, 237, 268, 271, 273, 286, 288, 289, 291, 294, 295 (mülga), 296, 298, 299, geçici m.6 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5
 - 5237 sayılı Türk Ceza Kanunu, m.128
-- 2004 sayılı İcra ve İflas Kanunu, m.16, 18, 50, 58, 62, 63, 67, 68, 68/a, 68/b, 72, 168-170/b — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3
-- 2577 sayılı İdari Yargılama Usulü Kanunu, m.3, 5, 11, 14, 15, 27, 31, 45, 46, 48, 49 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5
+- 2004 sayılı İcra ve İflas Kanunu, m.16, 18, 50, 58, 62, 63, 67, 68, 68/a, 68/b, 72, 168-170/b, 363, 364, Ek m.1 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3
+- 2577 sayılı İdari Yargılama Usulü Kanunu, m.3, 5, 11, 14, 15, 17, 20/A, 27, 31, 45, 46, 48, 49, Ek m.1 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5
 - 2576 sayılı Kanun m.7 (7589/4)
 - 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun, m.47-48 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6216&MevzuatTur=1&MevzuatTertip=5
 - Anayasa Mahkemesi İçtüzüğü m.59, 60, 66 (Ali Çiftci kararındaki aktarım; Bilgi Üniversitesi derlemesi 2016) — https://insanhaklarimerkezi.bilgi.edu.tr/media/uploads/2016/02/16/Anayasa_Mahkemesi_Ictuzugu_Ilgili_Maddeler.pdf
@@ -25,6 +25,13 @@
 - 6102 sayılı Türk Ticaret Kanunu, m.4, 5, 5/A
 - 6502 sayılı Tüketicinin Korunması Hakkında Kanun, m.68, 70, 73, 73/A — https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6502.pdf
 - Ticaret Bakanlığı Tebliği, RG 23.12.2025, S.33116 — https://www.turmob.org.tr/arsiv/mbs/resmigazete/33116-2.pdf
+- Ticaret Bakanlığı Tebliği (2027 tüketici hakem heyeti sınırı, 237.000 TL), RG 25.12.2026, S.33471, m.3 — https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-8.htm
+- 7550 sayılı Kanun m.20 (HMK Ek m.1/2, dava tarihi esası), RG 04.06.2025, S.32920 Mükerrer
+- 7571 sayılı Kanun m.3 (İİK Ek m.1/2), RG 25.12.2025
+- 6698 sayılı Kişisel Verilerin Korunması Kanunu, m.4 — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5
+- Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü, yıllara göre parasal sınırlar — https://higm.adalet.gov.tr/Home/SayfaDetay/parasal-sinirlar11082026093610 (HMK: https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260811094107693HMK.pdf ; İYUK: https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260814183043256%C4%B0YUK.pdf ; İİK: https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260811093827194%C4%B0%C4%B0K.pdf)
+- Vergi Usul Kanunu Genel Tebliği (Sıra No: 599), 2026 yeniden değerleme oranı %27,83, RG 24.11.2026, S.33440 — https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm
+- 6098 sayılı Türk Borçlar Kanunu, m.117, 314 (yapi-ve-yazim.md §5.5 örneği) — https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5
 - 4721 sayılı Türk Medeni Kanunu, m.161-166, 175, 184 — https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4721.pdf
 - 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun, m.8 — https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6284.pdf
 - 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun, m.2/2
@@ -37,6 +44,7 @@
 ### 14.2. Yargıtay (hukuk)
 - İBBGK E.2015/2 K.2017/1 T.03.03.2017
 - HGK E.2024/626 K.2025/741 T.26.11.2025 — https://mevzuat.adalet.gov.tr/ictihat/1206112300
+- HGK E.2025/9-356 K.2025/386 T.25.06.2025 — https://mevzuat.adalet.gov.tr/ictihat/1163281400
 - HGK E.2023/304 K.2025/92 T.26.02.2025 — https://mevzuat.adalet.gov.tr/ictihat/1137649700
 - HGK E.2021/517 K.2022/152 T.17.02.2022 (Bedesten documentId 759625200)
 - HGK E.2025/720 K.2026/490 T.16.09.2026 — https://mevzuat.adalet.gov.tr/ictihat/1233867000
@@ -108,7 +116,7 @@
 - Nesrin Çetinkaya ve Serhat Çetinkaya, B.No 2019/8563, 08.06.2023 — https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/BireyselBasvuru?id=a2JiOmVjYjQ2NGQ1LTY2ZTUtZWEzMi03Y2JjLTgzMTc3NThjNDc0Yg&type=BireyselBasvuru
 - Bülent Özer, B.No 2018/36896; Lila Turizm, B.No 2021/7643; Inspektorate, B.No 2017/29088
 - AYM Bireysel Başvuru Formu Kılavuzu — https://www.anayasa.gov.tr/media/5687/basvuru_kilavuzu.pdf ; AYM çevrim içi başvuru kılavuzu — https://www.anayasa.gov.tr/media/9910/online-basvuru-klavuz.pdf (her ikisi de bu çalışmada TLS hatası nedeniyle doğrudan açılamadı; içerik arama kayıtlarından)
-- Norm denetimi: E.2024/157 K.2025/121; E.2025/156 K.2026/131; E.2026/49 K.2026/48; E.2025/124 K.2025/203; E.2024/189 K.2025/83; E.2021/34 K.2022/21; E.2023/101 K.2023/207 (mevzuat dipnotlarındaki kayıtlar)
+- Norm denetimi: E.2024/157 K.2025/121; E.2025/156 K.2026/131; E.2026/49 K.2026/48; E.2025/124 K.2025/203; E.2024/189 K.2025/83; E.2021/34 K.2022/21; E.2020/73 K.2023/181; E.2023/101 K.2023/207 (mevzuat dipnotlarındaki kayıtlar)
 
 ### 14.6. TBB Disiplin Kurulu
 - E.2006/392 K.2006/471 — https://www.barobirlik.org.tr/disiplin-kararlari/103
@@ -226,9 +234,10 @@ Doğrulama, mevzuat için Bedesten/mevzuat.gov.tr güncel metinleri ve Resmî Ga
 
 **Sınırlar.**
 - Bazı kararların yalnız künyesi doğrulanmış, içeriği aktarım veya pasaj düzeyinde okunmuştur; bu durumlar metinde belirtilmiştir.
-- Bazı süreler (örn. HMK'da istinaf ve temyiz başvuru süreleri) bu çalışmada doğrulanmadığı için tabloya yazılmamıştır.
+- 30.11.2026 tarihli ilk sürümde doğrulanmamış olan HMK istinaf ve temyiz süreleri, CMK 286 ve CMK 299 26.12.2026'da kanun metninden okunup tabloya eklenmiştir. Bu tarihteki kontrol yalnız kanun yolu süreleri, kesinlik kuralları, parasal sınırlar, tüketici eşiği, HMK 28 ve 6698 m.4 ile sınırlıdır; diğer hükümler yeniden taranmamıştır.
 - AYM İçtüzüğü metni 2014 karar aktarımı ve 2016 derlemesine dayanır; anayasa.gov.tr sayfaları TLS hatası nedeniyle açılamadığından AYM kılavuzları ve e-başvuruya ilişkin bilgiler (1 Ekim 2025 başlangıcı, 40 MB sınırı) arama kayıtları ve haberlerle doğrulanmıştır. Güncel İçtüzük ve kılavuzlar ayrıca kontrol edilmelidir.
-- Kesinlik sınırları her yıl yeniden değerlenir; 2026 rakamları içtihattaki uygulamadan alınmıştır ve resmî ilanla teyit edilmelidir.
+- Kesinlik sınırları her yıl yeniden değerlenir. 2020-2026 tutarları Adalet Bakanlığı tablolarından alınmıştır. **2027 mahkeme sınırları hesaplanmıştır** (2026 tutarı × 1,2783, bin TL'nin altı atılarak); Bakanlığın 2027 tablosuyla teyit edilmelidir. İlk sürümdeki 2026 istinaf sınırı (40.000 TL) 2025 tutarıydı, 50.000 TL olarak; idari yargıdaki 31.000 ve 920.000 TL ise 2024 tutarlarıydı, 55.000 ve 1.661.000 TL olarak düzeltilmiştir.
+- Makam başlığı, eşleştirme tablosu, alıntı düzeni, kişisel veri dili ve üç turlu son okuma önerileri (yapi-ve-yazim.md §5.5, 5.6, 6.2, 8.5, 9.5) madde numarası verilen yerler dışında uygulama tavsiyesidir; kanuni zorunluluk değildir.
 - Ampirik bulguların neredeyse tamamı ABD ve Almanya verisidir; Türkiye'ye aktarımı ihtiyatla yapılmalıdır.
 - 7589 sayılı Kanunun HMK, İİK ve İYUK dışındaki etkileri taranmamıştır.
 
