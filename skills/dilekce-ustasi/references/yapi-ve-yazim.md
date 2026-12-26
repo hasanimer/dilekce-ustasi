@@ -2,7 +2,7 @@
 
 > Kaynak: "En İyi Dilekçe Nasıl Yazılır — Kaynaklı Araştırma Raporu" (30.11.2026). Köşeli parantezli atıflar doğrulanmış kaynaklardır; tam künyeler kaynakca.md dosyasında. Bilgi tarihi 30.11.2026, mevzuat değişmiş olabilir.
 
-İçindekiler: 5 Yapı ve çerçeve seçimi · 6 Olaylar, hukuki sebepler, karşı argüman · 7 Talep sonucu, deliller, ekler · 8 Dil, üslup, TCK 128, disiplin · 9 Biçim, uzunluk, tipografi, UYAP
+İçindekiler: 5 Yapı ve çerçeve seçimi · 6 Olaylar, hukuki sebepler, karşı argüman · 7 Talep sonucu, deliller, ekler · 8 Dil, üslup, TCK 128, disiplin, kişisel veri · 9 Biçim, uzunluk, tipografi, UYAP, son okuma
 
 ## 5. Yapı ve argüman çerçevesi seçimi
 
@@ -10,7 +10,7 @@
 
 - Antalya, "önemli olan ilk intiba" olduğundan can alıcı noktaların başa getirilmesini, önemsiz olgunun önemliyi örtmemesini önerir; bu öneri yargı kararı için yazılmıştır, dilekçeye uyarlanması bir çıkarımdır [Antalya 2022, s.958].
 - ABAD, belgenin yapı ve kapsamının ilk sayfalardan anlaşılmasını, metnin plan özeti veya içindekilerle başlamasını ister [ABAD Uygulama Talimatları p.50].
-- ABD Yüksek Mahkemesi'nde sorular (questions presented) kapaktan sonraki ilk sayfada, başka bilgi olmadan yer alır [SCOTUS Rule 24.1(a)].
+- ABD Yüksek Mahkemesinde sorular (questions presented) kapaktan sonraki ilk sayfada, başka bilgi olmadan yer alır [SCOTUS Rule 24.1(a)].
 - Hâkimlerin bilişsel sezgilere dayandığını gösteren deney de ilk izlenimi kazanmanın önemine işaret eder: 295 Florida hâkiminin yaklaşık üçte biri Bilişsel Yansıma Testi'nin üç sorusundan hiçbirini doğru yanıtlayamamıştır [Guthrie, Rachlinski & Wistrich 2007, ikincil kaynaklardan].
 
 **Pratik:** İlk sayfaya "Uyuşmazlığın özü ve talebimiz" başlıklı 3–5 satırlık bir paragraf koyun.
@@ -39,6 +39,30 @@ Garner'ın tekniğinde mesele en çok 75 kelimedir; ayrı kısa cümlelerle önc
 
 > Bu çerçeveler için kurulu Claude Code ortamınızda hazır **"dilekce-cerceveleri"** skill'leri bulunuyor (ör. "MIRAT ile cevap dilekçesi yaz", "Toulmin ile bilirkişi raporuna itiraz"; ayrıca CRAC, CREXAC, TREAT, IRAAC, klasik retorik vb.).
 
+### 5.5. Eşleştirme tablosu: vakıa, delil, norm, içtihat, talep
+
+Yazmaya başlamadan önce her talep için bir satır açın. Tablo dilekçeye konmaz; eksiği yazmadan önce göstermeye yarar. Aşağıdaki örnek kurgusaldır.
+
+| Talep | Norm koşulu | Vakıa (tarih, kişi, tutar) | Delil | İçtihat | Eksik |
+|---|---|---|---|---|---|
+| 45.000 TL kira alacağı ve faizi | Kira borcu muaccel (TBK 314) | Haziran-Ağustos 2026 kiraları ödenmedi, aylık 15.000 TL | Sözleşme m.4 (Ek-1), banka dökümü (Ek-2) | Gerekmiyor | Yok |
+| Aynı talep, faiz başlangıcı | Temerrüt (TBK 117) | Ödeme günü sözleşmede "her ayın 5'i" | Sözleşme m.4 (Ek-1) | Gerekmiyor | Faiz türü talepte yazılmamış |
+
+- **Soldan sağa okuyun:** Koşulu karşılayan vakıa yoksa talep dayanaksızdır. Vakıa var ama delil yoksa delili bulun, getirtme isteyin veya ispat yükünün kimde olduğunu yazın [HMK 119/1-e, 119/1-f, 194].
+- **Sağdan sola okuyun:** Hiçbir satırda kullanılmayan belge ek listesine girmez; hiçbir talebe bağlanmayan vakıa metinden çıkar veya neden gerekli olduğu yazılır.
+- **İçtihat son sütundur:** Karar, vakıanın veya delilin yerine geçmez. Norm açıksa ve uyuşmazlık yorumda değilse bu hücre boş kalabilir.
+- **Cevapta ve kanun yolunda:** Cevapta "talep" sütununa def'i veya itirazı, istinaf ve temyizde istinaf/temyiz sebebini yazın; "vakıa" sütununa kararın ilgili sayfa ve paragrafını ekleyin.
+- **Pratik:** Tablo bir çalışma yöntemidir; kanunda böyle bir belge aranmaz.
+
+### 5.6. Makam başlığı
+
+- **Kanundaki adı kullanın:** "Ankara 3. Asliye Hukuk Mahkemesine", "İstanbul 12. İş Mahkemesine". Asliye ve sulh hukukta "Hâkimliği" değil "Mahkemesi"; ceza soruşturmasındaki itirazlarda ise kurumun adı zaten "Sulh Ceza Hâkimliği"dir. Soruşturma dilekçesi "Cumhuriyet Başsavcılığına" yazılır. Mahkemenin adı zorunlu unsurdur [HMK 119/1-a].
+- **"Sayın" makam adının önüne gelmez.** Saygı başlıkla değil, dilekçenin diliyle gösterilir. Bu bir uygulama tavsiyesidir; "Sayın" yazmak usul eksikliği doğurmaz.
+- **Kesme işareti yok:** Kurum adına gelen ek ayrılmaz: "Mahkemesine", "Başkanlığına". Yanlış: "Mahkemesi'ne" (imla-ve-noktalama.md, kurum adlarına gelen ekler).
+- **İdari yargı:** Dilekçe mahkeme veya Danıştay **başkanlığına** hitap eder: "Ankara İdare Mahkemesi Başkanlığına" [İYUK 3/1].
+- **İstinaf ve temyiz:** Başlıkta incelemeyi yapacak merci, altında kararı veren mahkeme yer alsın: "İstanbul Bölge Adliye Mahkemesi İlgili Hukuk Dairesine – Gönderilmek üzere: İstanbul 5. Asliye Hukuk Mahkemesine". İstinaf dilekçesi kararı veren mahkemeye veya başka yer mahkemesine verilebilir [HMK 343/1; temyizde 366 yollamasıyla].
+- **Numara bilinmiyorsa:** Dava açılırken mahkeme numarası tevziyle belirlenir. Başlıkta "( )" ya da "..." bırakmayın; numarasız yazın ("Ankara Asliye Hukuk Mahkemesine"). Dosya açılmışsa numara ve esas no mutlaka yazılır.
+
 ---
 
 ## 6. Olayların anlatımı, hukuki sebepler, karşı argüman
@@ -56,6 +80,7 @@ Garner'ın tekniğinde mesele en çok 75 kelimedir; ayrı kısa cümlelerle önc
 - Hâkim Türk hukukunu resen uygular; hukuki sebebin yanlış gösterilmesi tek başına davayı kaybettirmez ve hukuki sebep değişikliği iddiayı genişletme yasağına tabi değildir [HMK 33; Er 2024, s.81].
 - Yine de doğru nitelendirme avukatın görevidir; hâkimin doğru kanaatine ve karşı tarafın hukuki dinlenilme hakkına hizmet eder [Er 2024, s.81].
 - **Pratik:** "HMK, TBK ve ilgili mevzuat" diye geçiştirmeyin; davayı taşıyan normu madde ve fıkrasıyla yazın, koşullarını vakıa paragraflarına bağlayın. Kanun metnini paragraflarca kopyalamayın.
+- **Alıntı düzeni:** Kararın veya normun yalnız uyuşmazlığı çözen cümlesini alın. Bir-iki satırlık alıntı tırnak içinde metnin akışında kalır; daha uzunu içeriden başlayan ayrı blok olur. Çıkardığınız yeri "(…)" ile gösterin, vurguyu siz eklediyseniz "(vurgu bize ait)" deyin. Alıntının hemen ardından neden bu olaya uyduğunu bir cümleyle yazın; kararın tam metni gerekiyorsa ek olarak sunun.
 
 ### 6.3. Karşı argüman ve cevap
 
@@ -129,6 +154,15 @@ Okunamayan, uygunsuz veya ilgisiz dilekçe için düzeltme süresi verilir; sür
 - **Dilekçe yazmamak da disiplin sorunudur:** Bilirkişi raporu ve ıslah dilekçelerine beyan sunmamak özen yükümlülüğüne aykırı bulunmuştur [TBB DK E.2026/506 K.2026/759].
 - Not: AYM Av.K. 134-135'i iptal etmiş, 7571 sayılı Kanun (RG 25.12.2025) disiplin suçlarını yeniden düzenlemiştir [TBB DK E.2025/1047 K.2026/74 metnindeki bilgi].
 
+### 8.5. Kişisel veri ve incinebilir kişiler
+
+- **Gerektiği kadar veri:** Kimlik ve adres bilgisi kanunun istediği yerde, taraf bölümünde kalsın; olaylar bölümünde tekrarlanmasın. Sağlık, cinsel yaşam, ceza geçmişi ve aile bilgisi yalnız bir norm koşulunu veya talebi destekliyorsa yazılır [HMK 119/1-b, c; 6698 m.4/2-ç: amaçla bağlantılı, sınırlı ve ölçülü olma].
+- **Üçüncü kişiler ve ekler:** Banka dökümü, mesajlaşma ve sağlık kaydı gibi eklerde davayla ilgisi olmayan kişi ve satırları gözden geçirin; ilgisizse yalnız gereken bölümü sunun. Belgeden bölüm çıkardıysanız bunu belirtin; aslının istenebileceğini unutmayın.
+- **Çocuklar:** Çocuğu tarafların mücadelesinin aracı gibi anlatmayın. Olguyu yaş, tarih ve gözlemle verin; niteleme uzman raporuna kalsın. Talep çocuğun yararı üzerinden gerekçelendirilir.
+- **Şiddet ve cinsel suç dosyaları:** Mağduru sorgulayan veya olayı ayrıntısıyla yeniden yaşatan anlatım yerine, suçun veya tedbirin koşulu için gereken olguları yazın. Koruma altındaki kişinin güncel adresini dilekçeye açıkça yazmadan önce gizlilik kararı olup olmadığını sorun.
+- **Dil:** Kişiyi durumuyla tanımlamayın: "engelli olan davacı" değil, gerekiyorsa "görme engeli bulunan davacı"; "bakıma muhtaç kadın" değil, "günlük bakım desteği alan davacı". Bu ifadeler uygulama tavsiyesidir.
+- **Gizli duruşma talebi:** Boşanmada hâkim, taraflardan birinin istemiyle duruşmayı gizli yapabilir [TMK 184/6]. Diğer hukuk davalarında dayanak genel ahlak veya kamu güvenliği olmalıdır. "Kişilerin korunmaya değer üstün menfaati" ibaresini AYM iptal etmiştir; yalnız buna dayanan talep kurmayın [HMK 28/2; AYM E.2020/73 K.2023/181].
+
 ---
 
 ## 9. Biçim ve teknik
@@ -171,3 +205,10 @@ Türk usul hukukunda genel bir sayfa veya kelime sınırı yoktur; 2025 Yargı R
 - **SEGBİS / e-duruşma:** 31.10.2026'dan itibaren ses-görüntü ile katılanlar için elle imza hükümleri uygulanmaz; ancak ikrar, yemin, feragat, kabul, sulh ve davanın geri alınmasına muvafakatte imza kuralı devam eder [HMK 149/4; 7589 m.22, 26/1-b].
 - **Duruşmalar arası süre:** En çok üç ay; zorunlu hâllerde gerekçeyle uzatılabilir [HMK 147/3 (7589/21)].
 
+### 9.5. Son okuma: üç ayrı tur
+
+Aynı okumada her şeye bakmak hata kaçırır. Üç kısa tur yapın, hepsini e-imzadan önce bitirin. Bu sıralama bir uygulama tavsiyesidir.
+
+1. **İçerik:** Yalnız başlıkları ve talep sonucunu okuyun; dava anlaşılıyor mu? Sonra §5.5 tablosuyla karşılaştırın: her talebin vakıası, delili ve normu metinde mi? Tutarlar, tarihler ve isimler her yerde aynı mı? Sonuç bölümü gerekçeyi tekrar etmeden yalnız ne istendiğini mi yazıyor?
+2. **Dil ve düzen:** İmla, terim birliği, uzun cümleler, başlık ve paragraf numaraları, sayfa numarası. Metnin içinde kalan yer tutucu (`[...]`), yorum veya eski dosyadan kalmış ad arayın.
+3. **Dosya:** Metindeki ek atıfları, ek listesi ve yüklenecek dosyalar bire bir tutuyor mu? Her eki açıp doğru belge ve okunaklı olduğunu görün. Başlıktaki mahkeme, esas numarası ve vekâletname bu dosyaya mı ait?
