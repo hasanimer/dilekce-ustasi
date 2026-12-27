@@ -83,8 +83,8 @@
 | **İdari başvuru (İYUK 11)** | Dava açmadan önce üst makama, yoksa işlemi yapan makama başvuru. | Başvuru işlemeye başlamış dava açma süresini durdurur; 30 gün içinde cevap verilmezse istek reddedilmiş sayılır (7331 ile 60 günden). | Ret veya zımni retle süre yeniden işler; başvuruya kadar geçen süre hesaba katılır (süre baştan başlamaz). | İYUK 11 |
 | **Yürütmenin durdurulması** | Açık hukuka aykırılık **ve** telafisi güç veya imkânsız zarar; teminat (adli yardım ve idareden alınmaz). | — | Aynı sebeplerle ikinci istem yasak. | İYUK 27 |
 | **YD kararına itiraz** | — | Tebliği izleyen günden 7 gün; bir defa. | İtiraz kararı kesin; temyiz edilemez. | İYUK 27/7; Danıştay 8.D E.2023/1195 K.2023/1040 |
-| **İstinaf** | İYUK 3 esaslarına göre. | Tebliğden 30 gün. Davanın açıldığı yılın sınırını geçmeyen davalarda karar kesin (2026: 55.000 TL; bkz. 3.7). İvedi yargılamada istinaf yok. | 7589 sonrası BAM'ın kaldırıp geri göndermesi sınırlı hâllere bağlandı. | İYUK 45, Ek m.1/3 (7524/52, 7589/5) |
-| **Temyiz** | Danıştay Başkanlığına hitap; İYUK 3 esasları; bozma sebepleri: görev/yetki dışı, hukuka aykırılık, karara etkili usul hatası. | Tebliğden 30 gün; **ivedi yargılamada 15 gün** (20/A-2/g). 46/1 listesi; (b) bendindeki miktar davanın açıldığı yıla göre belirlenir (2026: 1.661.000 TL; bkz. 3.7) + 31.07.2026 sonrası BAM kararlarında kaldırma üzerine yeni karar için 46/2 (istisnalar: tek hâkim, 4081, 3091, YUKK, fark kuralı, yalnız vekâlet ücreti/gider). | Eksiklik için 15 gün; tamamlanmazsa temyiz isteminde bulunulmamış sayılır. Harç ve gider için 7 gün; ödenmezse vazgeçilmiş sayılır. | İYUK 20/A, 46, 48, 49, Ek m.1/3; 7589 m.6 ve Geçici m.1/3 |
+| **İstinaf** | İYUK 3 esaslarına göre. | Tebliğden 30 gün. Davanın açıldığı yılın sınırını geçmeyen davalarda karar kesin (2026: 55.000 TL; bkz. 3.7). İvedi yargılamada istinaf yok. | 7589 sonrası BAM'ın kaldırıp geri göndermesi sınırlı hâllere bağlandı. | İYUK 45, Ek m.1/2 (7524/52, 7589/5) |
+| **Temyiz** | Danıştay Başkanlığına hitap; İYUK 3 esasları; bozma sebepleri: görev/yetki dışı, hukuka aykırılık, karara etkili usul hatası. | Tebliğden 30 gün; **ivedi yargılamada 15 gün** (20/A-2/g). 46/1 listesi; (b) bendindeki miktar davanın açıldığı yıla göre belirlenir (2026: 1.661.000 TL; bkz. 3.7) + 31.07.2026 sonrası BAM kararlarında kaldırma üzerine yeni karar için 46/2 (istisnalar: tek hâkim, 4081, 3091, YUKK, fark kuralı, yalnız vekâlet ücreti/gider). | Eksiklik için 15 gün; tamamlanmazsa temyiz isteminde bulunulmamış sayılır. Harç ve gider için 7 gün; ödenmezse vazgeçilmiş sayılır. | İYUK 20/A, 46, 48, 49, Ek m.1/2; 7589 m.6 ve Geçici m.1/3 |
 
 ### 3.6. Bireysel başvuru (AYM ve AİHM)
 
@@ -95,7 +95,7 @@
 
 ### 3.7. Yıllara göre parasal sınırlar
 
-**Hangi yılın tutarı?** Kararın verildiği yıl değil, **davanın açıldığı yıl** (HMK Ek m.1/2; İYUK Ek m.1/3). İcra mahkemesi kararlarında şikâyetin yapıldığı veya davanın açıldığı yıl (İİK Ek m.1/2). Senetle ispatta hukuki işlemin yapıldığı yıl (HMK Ek m.1/2). Kanun metnindeki tutarlar (ör. HMK 341'de 3.000 TL, 362'de 40.000 TL) nominaldir; dilekçeye bunları değil, aşağıdaki yıllık tutarı yaz.
+**Hangi yılın tutarı?** Kararın verildiği yıl değil, **davanın açıldığı yıl** (HMK Ek m.1/2; İYUK Ek m.1/2). İcra mahkemesi kararlarında şikâyetin yapıldığı veya davanın açıldığı yıl (İİK Ek m.1/2). Senetle ispatta hukuki işlemin yapıldığı yıl (HMK Ek m.1/2). Kanun metnindeki tutarlar (ör. HMK 341'de 3.000 TL, 362'de 40.000 TL) nominaldir; dilekçeye bunları değil, aşağıdaki yıllık tutarı yaz.
 
 **HMK ve İİK (TL)**
 
