@@ -115,7 +115,7 @@
 - Yaşar Çıkrıkcı, B.No 2020/36673, 17.07.2024 — https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/BireyselBasvuru?id=a2JiOmNhMmQ5Yjc5LWIwY2MtNWU0Mi03ZmZiLWI0Y2RkZGQ1MzFhMA&type=BireyselBasvuru
 - Nesrin Çetinkaya ve Serhat Çetinkaya, B.No 2019/8563, 08.06.2023 — https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/BireyselBasvuru?id=a2JiOmVjYjQ2NGQ1LTY2ZTUtZWEzMi03Y2JjLTgzMTc3NThjNDc0Yg&type=BireyselBasvuru
 - Bülent Özer, B.No 2018/36896; Lila Turizm, B.No 2021/7643; Inspektorate, B.No 2017/29088
-- AYM Bireysel Başvuru Formu Kılavuzu — https://www.anayasa.gov.tr/media/5687/basvuru_kilavuzu.pdf ; AYM çevrim içi başvuru kılavuzu — https://www.anayasa.gov.tr/media/9910/online-basvuru-klavuz.pdf (her ikisi de bu çalışmada TLS hatası nedeniyle doğrudan açılamadı; içerik arama kayıtlarından)
+- AYM Bireysel Başvuru Formu Kılavuzu — https://www.anayasa.gov.tr/media/5687/basvuru_kilavuzu.pdf ; AYM çevrim içi başvuru kılavuzu — https://www.anayasa.gov.tr/media/gh3k5slg/online-basvuru-klavuz.pdf (ikisi de 28.12.2026'da resmî siteden açılıp kontrol edildi)
 - Norm denetimi: E.2024/157 K.2025/121; E.2025/156 K.2026/131; E.2026/49 K.2026/48; E.2025/124 K.2025/203; E.2024/189 K.2025/83; E.2021/34 K.2022/21; E.2020/73 K.2023/181; E.2023/101 K.2023/207 (mevzuat dipnotlarındaki kayıtlar)
 
 ### 14.6. TBB Disiplin Kurulu
@@ -219,7 +219,7 @@
 
 Doğrulama, mevzuat için Bedesten/mevzuat.gov.tr güncel metinleri ve Resmî Gazete; içtihat için Yargıtay/Danıştay karar metinleri (mevzuat.adalet.gov.tr, De Jure), künye doğrulama araçları ve AYM Kararlar Bilgi Bankası; yabancı kaynaklar için resmî PDF ve sayfalar üzerinden yapılmıştır.
 
-**Kullanıcı PDF'i.** Kullanıcının verdiği ayrı bir dilekçe rehberi PDF'inden **78 iddia** çıkarıldı. PDF'in dayandığı kaynakların çoğu avukatlık bürosu blogları ve kişisel siteler olduğundan, iddialar mümkün olduğunca birincil kaynaktan (Bedesten/mevzuat.gov.tr kanun metni, Resmî Gazete, Yargıtay ve BAM karar metinleri) kontrol edildi; AYM e-başvurusu ve kılavuz önerileri, İçtüzük m.66 ve TBB Meslek Kuralları m.5 birincil metin açılamadığı için ikincil kaynak, arama kaydı veya haberle doğrulandı (bkz. Sınırlar, §8.4). Kaynakçaya blog değil birincil kaynak yazıldı.
+**Kullanıcı PDF'i.** Kullanıcının verdiği ayrı bir dilekçe rehberi PDF'inden **78 iddia** çıkarıldı. PDF'in dayandığı kaynakların çoğu avukatlık bürosu blogları ve kişisel siteler olduğundan, iddialar mümkün olduğunca birincil kaynaktan (Bedesten/mevzuat.gov.tr kanun metni, Resmî Gazete, Yargıtay ve BAM karar metinleri) kontrol edildi; AYM e-başvurusu ve kılavuz önerileri 28.12.2026'da resmî AYM kılavuzlarından doğrulandı; İçtüzük m.66 ve TBB Meslek Kuralları m.5 birincil metin açılamadığı için ikincil kaynak, arama kaydı veya haberle doğrulandı (bkz. Sınırlar, §8.4). Kaynakçaya blog değil birincil kaynak yazıldı.
 
 - **Doğrulandı:** 60
 - **Düzeltildi:** 11 (ör. tanıkta adres yaptırımı HMK 240/3'tedir, 243'te değil; istinaf sebepleri HMK 342/2-e'dedir, 2-ç'de değil; İYUK 15/3'teki harç istisnası yalnız 3. maddeye aykırılık içindir; CMK 294/1 "temyiz başvurusunda" der; 9. HD E.2017/899 kararı bir bozma değil, direnme üzerine ön incelemedir; HMK 111'de fer'i talebe geçmek için asli talebin "esastan" reddi gerekir)
@@ -235,7 +235,7 @@ Doğrulama, mevzuat için Bedesten/mevzuat.gov.tr güncel metinleri ve Resmî Ga
 **Sınırlar.**
 - Bazı kararların yalnız künyesi doğrulanmış, içeriği aktarım veya pasaj düzeyinde okunmuştur; bu durumlar metinde belirtilmiştir.
 - 30.11.2026 tarihli ilk sürümde doğrulanmamış olan HMK istinaf ve temyiz süreleri, CMK 286 ve CMK 299 26.12.2026'da kanun metninden okunup tabloya eklenmiştir. Bu tarihteki kontrol yalnız kanun yolu süreleri, kesinlik kuralları, parasal sınırlar, tüketici eşiği, HMK 28 ve 6698 m.4 ile sınırlıdır; diğer hükümler yeniden taranmamıştır.
-- AYM İçtüzüğü metni 2014 karar aktarımı ve 2016 derlemesine dayanır; anayasa.gov.tr sayfaları TLS hatası nedeniyle açılamadığından AYM kılavuzları ve e-başvuruya ilişkin bilgiler (1 Ekim 2025 başlangıcı, 40 MB sınırı) arama kayıtları ve haberlerle doğrulanmıştır. Güncel İçtüzük ve kılavuzlar ayrıca kontrol edilmelidir.
+- AYM İçtüzüğü metni 2014 karar aktarımı ve 2016 derlemesine dayanır; güncel İçtüzük metni ayrıca kontrol edilmelidir. E-başvuruya ilişkin bilgiler (1 Ekim 2025 başlangıcı, dosya başına 40 MB, en çok 150 evrak, tamamlanan başvuruya UYAP üzerinden evrak eklenememesi) ve form önerileri 28.12.2026'da resmî AYM kılavuzlarından doğrulanmıştır.
 - Kesinlik sınırları her yıl yeniden değerlenir. 2020-2026 tutarları Adalet Bakanlığı tablolarından alınmıştır. **2027 mahkeme sınırları hesaplanmıştır** (2026 tutarı × 1,2783, bin TL'nin altı atılarak); Bakanlığın 2027 tablosuyla teyit edilmelidir. İlk sürümdeki 2026 istinaf sınırı (40.000 TL) 2025 tutarıydı, 50.000 TL olarak; idari yargıdaki 31.000 ve 920.000 TL ise 2024 tutarlarıydı, 55.000 ve 1.661.000 TL olarak düzeltilmiştir.
 - Makam başlığı, eşleştirme tablosu, alıntı düzeni, kişisel veri dili ve üç turlu son okuma önerileri (yapi-ve-yazim.md §5.5, 5.6, 6.2, 8.5, 9.5) madde numarası verilen yerler dışında uygulama tavsiyesidir; kanuni zorunluluk değildir.
 - Ampirik bulguların neredeyse tamamı ABD ve Almanya verisidir; Türkiye'ye aktarımı ihtiyatla yapılmalıdır.

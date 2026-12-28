@@ -56,5 +56,5 @@
 - [ ] Harç, gider avansı, tebligat gideri yatırıldı, dekont eklendi.
 - [ ] Son okuma üç ayrı turda (içerik; dil ve düzen; dosya) ve e-imzadan önce yapıldı; imzadan sonra değişiklik olduysa belge yeniden imzalandı [5070 m.4].
 - [ ] E-imza ve UYAP gönderim alındısı kaydedildi; son güne bırakılmadı (UYAP'ta süre 23:59:59'da biter) [HMK 445/4; HGK E.2023/304 K.2025/92].
-- [ ] AYM e-başvurusunda bütün ekler gönderimden önce yüklendi (sonra eklenemez; dosya başına 40 MB).
+- [ ] AYM e-başvurusunda bütün ekler gönderimden önce yüklendi (sonra UYAP üzerinden eklenemez; dosya başına 40 MB, en çok 150 evrak).
 
