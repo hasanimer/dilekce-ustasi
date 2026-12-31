@@ -115,6 +115,7 @@
 - Yaşar Çıkrıkcı, B.No 2020/36673, 17.07.2024 — https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/BireyselBasvuru?id=a2JiOmNhMmQ5Yjc5LWIwY2MtNWU0Mi03ZmZiLWI0Y2RkZGQ1MzFhMA&type=BireyselBasvuru
 - Nesrin Çetinkaya ve Serhat Çetinkaya, B.No 2019/8563, 08.06.2023 — https://kararlarbilgibankasi.anayasa.gov.tr/kbb/pages/search/BireyselBasvuru?id=a2JiOmVjYjQ2NGQ1LTY2ZTUtZWEzMi03Y2JjLTgzMTc3NThjNDc0Yg&type=BireyselBasvuru
 - Bülent Özer, B.No 2018/36896; Lila Turizm, B.No 2021/7643; Inspektorate, B.No 2017/29088
+- AYM İçtüzüğü m.60/2-3 ve m.66/1-3 — https://anayasa.gov.tr/tr/mevzuat/ictuzuk/ (31.12.2026 tarihinde resmî metinden doğrulandı)
 - AYM Bireysel Başvuru Formu Kılavuzu — https://www.anayasa.gov.tr/media/5687/basvuru_kilavuzu.pdf ; AYM çevrim içi başvuru kılavuzu — https://www.anayasa.gov.tr/media/gh3k5slg/online-basvuru-klavuz.pdf (ikisi de 28.12.2026'da resmî siteden açılıp kontrol edildi)
 - Norm denetimi: E.2024/157 K.2025/121; E.2025/156 K.2026/131; E.2026/49 K.2026/48; E.2025/124 K.2025/203; E.2024/189 K.2025/83; E.2021/34 K.2022/21; E.2020/73 K.2023/181; E.2023/101 K.2023/207 (mevzuat dipnotlarındaki kayıtlar)
 
@@ -194,7 +195,7 @@
 > ### Yaygın ama yanlış / teyitsiz kanılar
 > - **"Yargıtay da istinaf gibi yalnız dilekçedeki sebeplerle bağlıdır."** Yanlış: HMK 366, 355'e atıf yapmaz; Yargıtay temyiz sebepleriyle bağlı değildir ve kanunun açık hükmüne aykırılığı inceleyebilir [HMK 369/1; HGK E.2023/714 K.2025/293]. Yine de bu takdire bağlıdır; temyiz dilekçesi tam gerekçeli yazılmalıdır.
 > - **"Ceza davasında önce kısa süre tutum dilekçesi verip gerekçeyi sonra bildiririz."** 1.6.2024 ve sonrasında verilen kararlarda artık mümkün değil: süre gerekçeli hükmün tebliğinden 2 haftadır, ek temyiz gerekçesine ilişkin CMK 295 yürürlükten kaldırılmıştır; eski hükümler yalnız bu tarihten önceki kararlara uygulanır [CMK 273, 291, 295 (mülga), geçici m.6/1-c; 7499/18-21].
-> - **"AYM formu 10 sayfayı aşarsa başvuru reddedilir."** Yanlış: aşmak yasak değildir, ayrıca olayların özeti eklenir [AYM İçtüzüğü m.59/60; madde ve fıkra numarası teyit edilemedi].
+> - **"AYM formu 10 sayfayı aşarsa başvuru reddedilir."** Yanlış: aşmak yasak değildir, ayrıca olayların özeti eklenir [AYM İçtüzüğü m.60/2].
 > - **"İşçilik alacağında belirsiz alacak davası açılır."** 31.07.2026 sonrası açılan davalarda yanlış: HMK 107 kaldırıldı; kısmi dava + HMK 109/4 [7589/19-20].
 > - **"Kambiyo itirazında satışın durması için 169/a-2 talebi gerekir."** Yanlış: itiraz satışı zaten durdurur; 169/a-2 (borca) ve 170/2 (imza) diğer takip işlemleri içindir [İİK 169-170].
 > - **"İYUK 15/5'e göre verilen dava ret kararına karşı kanun yolu yoktur."** Yanlış: 15/4 yalnız dilekçe ret kararlarını kapsar [İYUK 15].
@@ -219,13 +220,13 @@
 
 Doğrulama, mevzuat için Bedesten/mevzuat.gov.tr güncel metinleri ve Resmî Gazete; içtihat için Yargıtay/Danıştay karar metinleri (mevzuat.adalet.gov.tr, De Jure), künye doğrulama araçları ve AYM Kararlar Bilgi Bankası; yabancı kaynaklar için resmî PDF ve sayfalar üzerinden yapılmıştır.
 
-**Kullanıcı PDF'i.** Kullanıcının verdiği ayrı bir dilekçe rehberi PDF'inden **78 iddia** çıkarıldı. PDF'in dayandığı kaynakların çoğu avukatlık bürosu blogları ve kişisel siteler olduğundan, iddialar mümkün olduğunca birincil kaynaktan (Bedesten/mevzuat.gov.tr kanun metni, Resmî Gazete, Yargıtay ve BAM karar metinleri) kontrol edildi; AYM e-başvurusu ve kılavuz önerileri 28.12.2026'da resmî AYM kılavuzlarından doğrulandı; İçtüzük m.66 ve TBB Meslek Kuralları m.5 birincil metin açılamadığı için ikincil kaynak, arama kaydı veya haberle doğrulandı (bkz. Sınırlar, §8.4). Kaynakçaya blog değil birincil kaynak yazıldı.
+**Kullanıcı PDF'i.** Kullanıcının verdiği ayrı bir dilekçe rehberi PDF'inden **78 iddia** çıkarıldı. PDF'in dayandığı kaynakların çoğu avukatlık bürosu blogları ve kişisel siteler olduğundan, iddialar mümkün olduğunca birincil kaynaktan (Bedesten/mevzuat.gov.tr kanun metni, Resmî Gazete, Yargıtay ve BAM karar metinleri) kontrol edildi; AYM e-başvurusu ve kılavuz önerileri 28.12.2026'da resmî AYM kılavuzlarından doğrulandı; AYM İçtüzüğü m.60/2-3 ve m.66/1-3 31.12.2026'da resmî metinden doğrulandı; TBB Meslek Kuralları m.5 birincil metin açılamadığı için ikincil kaynak, arama kaydı veya haberle doğrulandı (bkz. Sınırlar, §8.4). Kaynakçaya blog değil birincil kaynak yazıldı.
 
 - **Doğrulandı:** 60
 - **Düzeltildi:** 11 (ör. tanıkta adres yaptırımı HMK 240/3'tedir, 243'te değil; istinaf sebepleri HMK 342/2-e'dedir, 2-ç'de değil; İYUK 15/3'teki harç istisnası yalnız 3. maddeye aykırılık içindir; CMK 294/1 "temyiz başvurusunda" der; 9. HD E.2017/899 kararı bir bozma değil, direnme üzerine ön incelemedir; HMK 111'de fer'i talebe geçmek için asli talebin "esastan" reddi gerekir)
-- **Doğrulanamadı:** 7 — ana metne kesin bilgi olarak konmadı:
+- **İlk incelemede doğrulanamadı:** 7 — sonraki kısmi doğrulama aşağıda belirtilmiştir:
   - Times New Roman/Arial ve punto kullanımının, baro sicil no ve UETS adresinin kanuni zorunluluk olmadığı iddiası (Resmî Yazışma Yönetmeliği'nin metni doğrulandı, ama avukat dilekçesini bağlayıp bağlamadığı ve başka bir zorunlu hüküm bulunup bulunmadığı teyit edilemedi).
-  - AYM formundaki 10 sayfa kuralının İçtüzük m.59/2'de mi m.60/2'de mi olduğu; özete ilişkin 10 sayfa sınırı ve tedbirin m.73'te olduğu.
+  - AYM formundaki 10 sayfa kuralının dayanağı sonradan m.60/2 olarak doğrulandı (31.12.2026); özete ilişkin ayrı 10 sayfa sınırı ve tedbirin m.73'te olduğu iddiaları bu kontrolde ayrıca değerlendirilmedi.
   - İçtüzüğün olay özeti için açık bir sayfa sınırı koymadığı iddiası.
   - Somutlaştırılmamış vakıa nedeniyle verilen retin kesin hüküm oluşturmadığına ilişkin doktrin görüşü (Özekes; makale açılmadı, Yargıtay kararı bulunamadı).
   - Terditli davada asli talep reddedilip fer'i talep hakkında hüküm kurulmamasının bozma sebebi olduğu iddiası (HMK 111/2 ve 297/2'den mantıksal çıkarım; içtihatla teyit edilmedi; bulunan 8. HD kararı tersi duruma ilişkindir).
@@ -235,7 +236,7 @@ Doğrulama, mevzuat için Bedesten/mevzuat.gov.tr güncel metinleri ve Resmî Ga
 **Sınırlar.**
 - Bazı kararların yalnız künyesi doğrulanmış, içeriği aktarım veya pasaj düzeyinde okunmuştur; bu durumlar metinde belirtilmiştir.
 - 30.11.2026 tarihli ilk sürümde doğrulanmamış olan HMK istinaf ve temyiz süreleri, CMK 286 ve CMK 299 26.12.2026'da kanun metninden okunup tabloya eklenmiştir. Bu tarihteki kontrol yalnız kanun yolu süreleri, kesinlik kuralları, parasal sınırlar, tüketici eşiği, HMK 28 ve 6698 m.4 ile sınırlıdır; diğer hükümler yeniden taranmamıştır.
-- AYM İçtüzüğü metni 2014 karar aktarımı ve 2016 derlemesine dayanır; güncel İçtüzük metni ayrıca kontrol edilmelidir. E-başvuruya ilişkin bilgiler (1 Ekim 2025 başlangıcı, dosya başına 40 MB, en çok 150 evrak, tamamlanan başvuruya UYAP üzerinden evrak eklenememesi) ve form önerileri 28.12.2026'da resmî AYM kılavuzlarından doğrulanmıştır.
+- AYM İçtüzüğü m.60/2-3 ve m.66/1-3, 31.12.2026'da AYM'nin resmî güncel metninden doğrulanmıştır. Bu kontrol diğer İçtüzük hükümlerinin bütünüyle yeniden tarandığı anlamına gelmez. E-başvuruya ilişkin bilgiler (1 Ekim 2025 başlangıcı, dosya başına 40 MB, en çok 150 evrak, tamamlanan başvuruya UYAP üzerinden evrak eklenememesi) ve form önerileri 28.12.2026'da resmî AYM kılavuzlarından doğrulanmıştır.
 - Kesinlik sınırları her yıl yeniden değerlenir. 2020-2026 tutarları Adalet Bakanlığı tablolarından alınmıştır. **2027 mahkeme sınırları hesaplanmıştır** (2026 tutarı × 1,2783, bin TL'nin altı atılarak); Bakanlığın 2027 tablosuyla teyit edilmelidir. İlk sürümdeki 2026 istinaf sınırı (40.000 TL) 2025 tutarıydı, 50.000 TL olarak; idari yargıdaki 31.000 ve 920.000 TL ise 2024 tutarlarıydı, 55.000 ve 1.661.000 TL olarak düzeltilmiştir.
 - Makam başlığı, eşleştirme tablosu, alıntı düzeni, kişisel veri dili ve üç turlu son okuma önerileri (yapi-ve-yazim.md §5.5, 5.6, 6.2, 8.5, 9.5) madde numarası verilen yerler dışında uygulama tavsiyesidir; kanuni zorunluluk değildir.
 - Ampirik bulguların neredeyse tamamı ABD ve Almanya verisidir; Türkiye'ye aktarımı ihtiyatla yapılmalıdır.
